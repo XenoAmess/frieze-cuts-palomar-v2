@@ -34,3 +34,10 @@ The [graph project](graph/RESULTS.md) treats proper colourings on quotients,
 transversals of signed vector classes, deletion of vertices of degree at most two,
 partition inversion and injectivity obstructions. The graph enumeration and the
 translation of remaining graphs into branch equations are still separate steps.
+
+## Labelled sieves
+
+The [sieve project](sieve/RESULTS.md) passes from cyclic cuts to unordered labelled
+diagonals and proves the two weighted counting identities at every odd prime.
+The graph counts are represented by closed walk classes grouped by initial edge.
+This does not evaluate all the resulting graph counts or prove the limit laws.
