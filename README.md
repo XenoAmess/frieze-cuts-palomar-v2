@@ -1,0 +1,22 @@
+# Obstructions to Simultaneous Reduction of Frieze Quiddities Modulo Twice an Odd Prime
+
+Jin Xu · [Preprint v2](https://doi.org/10.5281/zenodo.25633809)
+
+These are partial formal proofs for the paper, using Lean 4.37.1 with Std.
+Each project is self-contained. Run `lake build` in the desired subdirectory.
+Challenge gives statement templates with deliberate proof holes.
+All proof bodies are in Solution. The files are independent.
+
+- [General statements](general/RESULTS.md) include the walk and sieve arguments, the local
+  matrix estimates and the algebra of the explicit branch systems.
+- [Boundary evaluations](boundary/RESULTS.md) handle the recorded systems at 3, 5 and 7.
+- [Source locations](theorems.json) refer to files in the preprint supplement.
+
+The 152 declaration targets include auxiliary results. They do not amount to a formal
+derivation of all the paper's results. In particular the proofs of pair estimates,
+asymptotic limits and the completeness of the graph-to-polynomial translation rely on
+the paper and its computational supplement. Formal comparison does not certify that
+translation or the correspondence between prose and definitions.
+
+The original Lean code is distributed under the MIT licence. OpenAI Codex was used
+in the research, programming, proof development, statement extraction and writing.
