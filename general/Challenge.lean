@@ -182,10 +182,9 @@ structure Frame (R : Type) [Field R] where
 noncomputable instance : BEq (Frame R) := ⟨fun v w => decide (same v.x w.x)⟩
 noncomputable def edge (v w : Frame R) := decide (sign (cross v.x w.x))
 noncomputable def line (v w : Frame R) := decide (cross v.x w.x = 0)
+theorem stepDet (v : Frame R) (t : R) : cross (v.u.1+t*v.x.1,v.u.2+t*v.x.2) (Cuts.flip v.x) = 1 := by sorry
 def stepV (v : Frame R) (t : R) : Frame R :=
-  ⟨(v.u.1+t*v.x.1,v.u.2+t*v.x.2), Cuts.flip v.x, by
-    have h := v.det
-    simp only [cross,Cuts.flip] at *; grind⟩
+  ⟨(v.u.1+t*v.x.1,v.u.2+t*v.x.2), Cuts.flip v.x, stepDet v t⟩
 def nb (l : List R) (v : Frame R) := l.map (stepV v)
 theorem turn (v : Frame R) (t : R) : cross v.x (stepV v t).x = 1 := by sorry
 theorem linear (v w : Frame R) (t : R) : cross (stepV v t).x w.x = cross v.u w.x + t*cross v.x w.x := by sorry

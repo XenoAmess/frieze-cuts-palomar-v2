@@ -12,7 +12,7 @@ All proof bodies are in Solution. The files are independent.
 - [Boundary evaluations](boundary/RESULTS.md) handle the recorded systems at 3, 5 and 7.
 - [Source locations](theorems.json) refer to files in the preprint supplement.
 
-The 152 declaration targets include auxiliary results. They do not amount to a formal
+The 152 original declarations and one explicit determinant lemma include auxiliary results. They do not amount to a formal
 derivation of all the paper's results. In particular the proofs of pair estimates,
 asymptotic limits and the completeness of the graph-to-polynomial translation rely on
 the paper and its computational supplement. Formal comparison does not certify that

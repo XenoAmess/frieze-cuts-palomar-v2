@@ -54,6 +54,7 @@
     "Mixing.five",
     "Mixing.bounds",
     "Mixing.uniform",
+    "Farey.stepDet",
     "Farey.turn",
     "Farey.linear",
     "Farey.identify",

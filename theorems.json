@@ -363,684 +363,691 @@
     "Solution": 679,
     "Challenge": 169
   },
+  "Farey.stepDet": {
+    "unit": "general",
+    "source": "lean/Farey.lean",
+    "line": 20,
+    "Solution": 711,
+    "Challenge": 185
+  },
   "Farey.turn": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 27,
-    "Solution": 716,
-    "Challenge": 190
+    "Solution": 717,
+    "Challenge": 189
   },
   "Farey.linear": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 33,
-    "Solution": 721,
-    "Challenge": 191
+    "Solution": 722,
+    "Challenge": 190
   },
   "Farey.identify": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 37,
-    "Solution": 724,
-    "Challenge": 192
+    "Solution": 725,
+    "Challenge": 191
   },
   "Farey.both_zero": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 42,
-    "Solution": 728,
-    "Challenge": 193
+    "Solution": 729,
+    "Challenge": 192
   },
   "Farey.same_step": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 51,
-    "Solution": 736,
-    "Challenge": 194
+    "Solution": 737,
+    "Challenge": 193
   },
   "Farey.frame_complete": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 63,
-    "Solution": 747,
-    "Challenge": 195
+    "Solution": 748,
+    "Challenge": 194
   },
   "Farey.frame_unique": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 73,
-    "Solution": 756,
-    "Challenge": 196
+    "Solution": 757,
+    "Challenge": 195
   },
   "Farey.entries": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 82,
-    "Solution": 764,
-    "Challenge": 198
+    "Solution": 765,
+    "Challenge": 197
   },
   "Farey.one": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 91,
-    "Solution": 772,
-    "Challenge": 200
+    "Solution": 773,
+    "Challenge": 199
   },
   "Farey.linear_count": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 108,
-    "Solution": 788,
-    "Challenge": 201
+    "Solution": 789,
+    "Challenge": 200
   },
   "Farey.split_sign": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 115,
-    "Solution": 794,
-    "Challenge": 202
+    "Solution": 795,
+    "Challenge": 201
   },
   "Farey.mapped": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 130,
-    "Solution": 808,
-    "Challenge": 203
+    "Solution": 809,
+    "Challenge": 202
   },
   "Farey.lines": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 134,
-    "Solution": 811,
-    "Challenge": 204
+    "Solution": 812,
+    "Challenge": 203
   },
   "Farey.common_count": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 145,
-    "Solution": 821,
-    "Challenge": 205
+    "Solution": 822,
+    "Challenge": 204
   },
   "Farey.single": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 162,
-    "Solution": 837,
-    "Challenge": 206
+    "Solution": 838,
+    "Challenge": 205
   },
   "Farey.laws": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 174,
-    "Solution": 848,
-    "Challenge": 207
+    "Solution": 849,
+    "Challenge": 206
   },
   "Farey.frame_exists": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 178,
-    "Solution": 851,
-    "Challenge": 208
+    "Solution": 852,
+    "Challenge": 207
   },
   "Farey.mixing": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 188,
-    "Solution": 860,
-    "Challenge": 209
+    "Solution": 861,
+    "Challenge": 208
   },
   "Farey.edge_totals": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 195,
-    "Solution": 866,
-    "Challenge": 214
+    "Solution": 867,
+    "Challenge": 213
   },
   "Farey.forces": {
     "unit": "general",
     "source": "lean/Farey.lean",
     "line": 228,
-    "Solution": 898,
-    "Challenge": 220
+    "Solution": 899,
+    "Challenge": 219
   },
   "Avoidance.paired": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 7,
-    "Solution": 912,
-    "Challenge": 228
+    "Solution": 913,
+    "Challenge": 227
   },
   "Avoidance.permSum": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 26,
-    "Solution": 930,
-    "Challenge": 229
+    "Solution": 931,
+    "Challenge": 228
   },
   "Avoidance.intensity": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 33,
-    "Solution": 936,
-    "Challenge": 230
+    "Solution": 937,
+    "Challenge": 229
   },
   "Avoidance.mass_bounds": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 57,
-    "Solution": 958,
-    "Challenge": 235
+    "Solution": 959,
+    "Challenge": 234
   },
   "Avoidance.step": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 66,
-    "Solution": 966,
-    "Challenge": 236
+    "Solution": 967,
+    "Challenge": 235
   },
   "Avoidance.scaled": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 81,
-    "Solution": 979,
-    "Challenge": 240
+    "Solution": 980,
+    "Challenge": 239
   },
   "Avoidance.add": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 89,
-    "Solution": 986,
-    "Challenge": 241
+    "Solution": 987,
+    "Challenge": 240
   },
   "Avoidance.omit_tests": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 94,
-    "Solution": 988,
-    "Challenge": 242
+    "Solution": 989,
+    "Challenge": 241
   },
   "Avoidance.product_error": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 135,
-    "Solution": 1024,
-    "Challenge": 253
+    "Solution": 1025,
+    "Challenge": 252
   },
   "Avoidance.peak": {
     "unit": "general",
     "source": "lean/Avoidance.lean",
     "line": 177,
-    "Solution": 1064,
-    "Challenge": 254
+    "Solution": 1065,
+    "Challenge": 253
   },
   "Profiles.spec": {
     "unit": "general",
     "source": "lean/Profiles.lean",
     "line": 16,
-    "Solution": 1088,
-    "Challenge": 269
+    "Solution": 1089,
+    "Challenge": 268
   },
   "Profiles.exhaustive": {
     "unit": "general",
     "source": "lean/Profiles.lean",
     "line": 20,
-    "Solution": 1091,
-    "Challenge": 270
+    "Solution": 1092,
+    "Challenge": 269
   },
   "Profiles.obstruction": {
     "unit": "general",
     "source": "lean/Profiles.lean",
     "line": 44,
-    "Solution": 1114,
-    "Challenge": 271
+    "Solution": 1115,
+    "Challenge": 270
   },
   "Profiles.per_word": {
     "unit": "general",
     "source": "lean/Profiles.lean",
     "line": 62,
-    "Solution": 1130,
-    "Challenge": 272
+    "Solution": 1131,
+    "Challenge": 271
   },
   "Roots.quadratic": {
     "unit": "general",
     "source": "lean/Roots.lean",
     "line": 19,
-    "Solution": 1151,
-    "Challenge": 283
+    "Solution": 1152,
+    "Challenge": 282
   },
   "Roots.prism": {
     "unit": "general",
     "source": "lean/Roots.lean",
     "line": 79,
-    "Solution": 1210,
-    "Challenge": 284
+    "Solution": 1211,
+    "Challenge": 283
   },
   "Roots.prism_test": {
     "unit": "general",
     "source": "lean/Roots.lean",
     "line": 88,
-    "Solution": 1218,
-    "Challenge": 286
+    "Solution": 1219,
+    "Challenge": 285
   },
   "Tally.same": {
     "unit": "general",
     "source": "lean/Tally.lean",
     "line": 10,
-    "Solution": 1237,
-    "Challenge": 297
+    "Solution": 1238,
+    "Challenge": 296
   },
   "Tally.union": {
     "unit": "general",
     "source": "lean/Tally.lean",
     "line": 15,
-    "Solution": 1241,
-    "Challenge": 298
+    "Solution": 1242,
+    "Challenge": 297
   },
   "Tally.linear": {
     "unit": "general",
     "source": "lean/Tally.lean",
     "line": 29,
-    "Solution": 1253,
-    "Challenge": 300
+    "Solution": 1254,
+    "Challenge": 299
   },
   "Tally.mono": {
     "unit": "general",
     "source": "lean/Tally.lean",
     "line": 42,
-    "Solution": 1265,
-    "Challenge": 301
+    "Solution": 1266,
+    "Challenge": 300
   },
   "Rows.collect": {
     "unit": "general",
     "source": "lean/Rows.lean",
     "line": 32,
-    "Solution": 1298,
-    "Challenge": 329
+    "Solution": 1299,
+    "Challenge": 328
   },
   "Rows.boundaries": {
     "unit": "general",
     "source": "lean/Rows.lean",
     "line": 41,
-    "Solution": 1306,
-    "Challenge": 330
+    "Solution": 1307,
+    "Challenge": 329
   },
   "Rows.example10": {
     "unit": "general",
     "source": "lean/Rows.lean",
     "line": 51,
-    "Solution": 1313,
-    "Challenge": 333
+    "Solution": 1314,
+    "Challenge": 332
   },
   "Exclusions.B_0000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1013,
-    "Solution": 2039,
-    "Challenge": 347
+    "Solution": 2040,
+    "Challenge": 346
   },
   "Exclusions.B_0000_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1094,
-    "Solution": 2119,
-    "Challenge": 348
+    "Solution": 2120,
+    "Challenge": 347
   },
   "Exclusions.count_B_0000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1097,
-    "Solution": 2121,
-    "Challenge": 349
+    "Solution": 2122,
+    "Challenge": 348
   },
   "Exclusions.B_1000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1142,
-    "Solution": 2164,
-    "Challenge": 351
+    "Solution": 2165,
+    "Challenge": 350
   },
   "Exclusions.B_1000_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1223,
-    "Solution": 2244,
-    "Challenge": 352
+    "Solution": 2245,
+    "Challenge": 351
   },
   "Exclusions.count_B_1000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1226,
-    "Solution": 2246,
-    "Challenge": 353
+    "Solution": 2247,
+    "Challenge": 352
   },
   "Exclusions.D_0000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1270,
-    "Solution": 2288,
-    "Challenge": 355
+    "Solution": 2289,
+    "Challenge": 354
   },
   "Exclusions.count_D_0000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1322,
-    "Solution": 2339,
-    "Challenge": 356
+    "Solution": 2340,
+    "Challenge": 355
   },
   "Exclusions.D_1001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1363,
-    "Solution": 2378,
-    "Challenge": 358
+    "Solution": 2379,
+    "Challenge": 357
   },
   "Exclusions.count_D_1001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1415,
-    "Solution": 2429,
-    "Challenge": 359
+    "Solution": 2430,
+    "Challenge": 358
   },
   "Exclusions.F_00000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1469,
-    "Solution": 2481,
-    "Challenge": 361
+    "Solution": 2482,
+    "Challenge": 360
   },
   "Exclusions.count_F_00000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1539,
-    "Solution": 2550,
-    "Challenge": 362
+    "Solution": 2551,
+    "Challenge": 361
   },
   "Exclusions.F_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1594,
-    "Solution": 2603,
-    "Challenge": 364
+    "Solution": 2604,
+    "Challenge": 363
   },
   "Exclusions.count_F_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1665,
-    "Solution": 2673,
-    "Challenge": 365
+    "Solution": 2674,
+    "Challenge": 364
   },
   "Exclusions.F_10110": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1720,
-    "Solution": 2726,
-    "Challenge": 367
+    "Solution": 2727,
+    "Challenge": 366
   },
   "Exclusions.count_F_10110": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1791,
-    "Solution": 2796,
-    "Challenge": 368
+    "Solution": 2797,
+    "Challenge": 367
   },
   "Exclusions.F_10111": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1845,
-    "Solution": 2848,
-    "Challenge": 370
+    "Solution": 2849,
+    "Challenge": 369
   },
   "Exclusions.count_F_10111": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1915,
-    "Solution": 2917,
-    "Challenge": 371
+    "Solution": 2918,
+    "Challenge": 370
   },
   "Exclusions.G_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 1968,
-    "Solution": 2968,
-    "Challenge": 373
+    "Solution": 2969,
+    "Challenge": 372
   },
   "Exclusions.G_00001_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2079,
-    "Solution": 3078,
-    "Challenge": 374
+    "Solution": 3079,
+    "Challenge": 373
   },
   "Exclusions.count_G_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2082,
-    "Solution": 3080,
-    "Challenge": 375
+    "Solution": 3081,
+    "Challenge": 374
   },
   "Exclusions.G_00010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2138,
-    "Solution": 3134,
-    "Challenge": 377
+    "Solution": 3135,
+    "Challenge": 376
   },
   "Exclusions.G_00010_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2249,
-    "Solution": 3244,
-    "Challenge": 378
+    "Solution": 3245,
+    "Challenge": 377
   },
   "Exclusions.count_G_00010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2252,
-    "Solution": 3246,
-    "Challenge": 379
+    "Solution": 3247,
+    "Challenge": 378
   },
   "Exclusions.G_11001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2309,
-    "Solution": 3301,
-    "Challenge": 381
+    "Solution": 3302,
+    "Challenge": 380
   },
   "Exclusions.G_11001_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2422,
-    "Solution": 3413,
-    "Challenge": 382
+    "Solution": 3414,
+    "Challenge": 381
   },
   "Exclusions.count_G_11001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2425,
-    "Solution": 3415,
-    "Challenge": 383
+    "Solution": 3416,
+    "Challenge": 382
   },
   "Exclusions.G_11010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2482,
-    "Solution": 3470,
-    "Challenge": 385
+    "Solution": 3471,
+    "Challenge": 384
   },
   "Exclusions.G_11010_distinct": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2595,
-    "Solution": 3582,
-    "Challenge": 386
+    "Solution": 3583,
+    "Challenge": 385
   },
   "Exclusions.count_G_11010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2598,
-    "Solution": 3584,
-    "Challenge": 387
+    "Solution": 3585,
+    "Challenge": 386
   },
   "Exclusions.I_00010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2655,
-    "Solution": 3639,
-    "Challenge": 389
+    "Solution": 3640,
+    "Challenge": 388
   },
   "Exclusions.count_I_00010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2724,
-    "Solution": 3707,
-    "Challenge": 390
+    "Solution": 3708,
+    "Challenge": 389
   },
   "Exclusions.I_00100": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2780,
-    "Solution": 3761,
-    "Challenge": 392
+    "Solution": 3762,
+    "Challenge": 391
   },
   "Exclusions.count_I_00100": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2851,
-    "Solution": 3831,
-    "Challenge": 393
+    "Solution": 3832,
+    "Challenge": 392
   },
   "Exclusions.count_A_01": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2872,
-    "Solution": 3850,
-    "Challenge": 395
+    "Solution": 3851,
+    "Challenge": 394
   },
   "Exclusions.count_A_10": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2893,
-    "Solution": 3869,
-    "Challenge": 397
+    "Solution": 3870,
+    "Challenge": 396
   },
   "Exclusions.count_C_0010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2930,
-    "Solution": 3904,
-    "Challenge": 399
+    "Solution": 3905,
+    "Challenge": 398
   },
   "Exclusions.count_C_1100": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2967,
-    "Solution": 3939,
-    "Challenge": 401
+    "Solution": 3940,
+    "Challenge": 400
   },
   "Exclusions.count_E_0000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 2999,
-    "Solution": 3969,
-    "Challenge": 403
+    "Solution": 3970,
+    "Challenge": 402
   },
   "Exclusions.count_E_1011": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3036,
-    "Solution": 4004,
-    "Challenge": 405
+    "Solution": 4005,
+    "Challenge": 404
   },
   "Exclusions.count_H_00101": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3082,
-    "Solution": 4048,
-    "Challenge": 407
+    "Solution": 4049,
+    "Challenge": 406
   },
   "Exclusions.count_H_11100": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3131,
-    "Solution": 4095,
-    "Challenge": 409
+    "Solution": 4096,
+    "Challenge": 408
   },
   "Exclusions.count_J_00000": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3185,
-    "Solution": 4147,
-    "Challenge": 411
+    "Solution": 4148,
+    "Challenge": 410
   },
   "Exclusions.count_J_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3237,
-    "Solution": 4197,
-    "Challenge": 413
+    "Solution": 4198,
+    "Challenge": 412
   },
   "Exclusions.count_J_10010": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3288,
-    "Solution": 4246,
-    "Challenge": 415
+    "Solution": 4247,
+    "Challenge": 414
   },
   "Exclusions.count_J_10011": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3340,
-    "Solution": 4296,
-    "Challenge": 417
+    "Solution": 4297,
+    "Challenge": 416
   },
   "Exclusions.count_K_00100": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3387,
-    "Solution": 4341,
-    "Challenge": 419
+    "Solution": 4342,
+    "Challenge": 418
   },
   "Exclusions.count_K_11001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3474,
-    "Solution": 4426,
-    "Challenge": 421
+    "Solution": 4427,
+    "Challenge": 420
   },
   "Exclusions.count_L_00001": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3552,
-    "Solution": 4502,
-    "Challenge": 423
+    "Solution": 4503,
+    "Challenge": 422
   },
   "Exclusions.count_L_10110": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3596,
-    "Solution": 4544,
-    "Challenge": 425
+    "Solution": 4545,
+    "Challenge": 424
   },
   "Exclusions.evaluate": {
     "unit": "general",
     "source": "lean/Exclusions.lean",
     "line": 3636,
-    "Solution": 4582,
-    "Challenge": 457
+    "Solution": 4583,
+    "Challenge": 456
   },
   "Frieze.diagonal_bounds": {
     "unit": "general",
     "source": "lean/Frieze.lean",
     "line": 15,
-    "Solution": 4628,
-    "Challenge": 467
+    "Solution": 4629,
+    "Challenge": 466
   },
   "Frieze.fromBranches": {
     "unit": "general",
     "source": "lean/Frieze.lean",
     "line": 22,
-    "Solution": 4632,
-    "Challenge": 468
+    "Solution": 4633,
+    "Challenge": 467
   },
   "Small.at3": {
     "unit": "boundary",

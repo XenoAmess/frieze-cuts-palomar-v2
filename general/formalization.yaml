@@ -21,7 +21,7 @@ sources:
     note: Selected arguments in the preprint v2 and its proof supplement.
 status:
   scope: >-
-    149 explicit theorem targets. Continuants and cut tests, signed Farey walks, local mixing and avoidance inequalities, and evaluation of the given branch systems and coefficient rows. See the declaration index for the exact scope.
+    150 explicit theorem targets. Continuants and cut tests, signed Farey walks, local mixing and avoidance inequalities, and evaluation of the given branch systems and coefficient rows. See the declaration index for the exact scope.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Classical.choice, Quot.sound]
