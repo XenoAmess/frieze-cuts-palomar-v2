@@ -20,3 +20,10 @@ translation or the correspondence between prose and definitions.
 
 The original Lean code is distributed under the MIT licence. OpenAI Codex was used
 in the research, programming, proof development, statement extraction and writing.
+
+## Additional proofs
+
+The [extension](extension/RESULTS.md) proves more results for the same paper after publication.
+The additions cover solution counts, CRT strata identities, diagonal enumeration and the
+four-cycle example. The source index in that directory distinguishes new proofs from the
+original modules. The extension does not change the published bundle or the original projects.
