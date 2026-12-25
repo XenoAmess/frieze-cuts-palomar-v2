@@ -27,3 +27,10 @@ The [extension](extension/RESULTS.md) proves more results for the same paper aft
 The additions cover solution counts, CRT strata identities, diagonal enumeration and the
 four-cycle example. The source index in that directory distinguishes new proofs from the
 original modules. The extension does not change the published bundle or the original projects.
+
+## Graph arguments
+
+The [graph project](graph/RESULTS.md) treats proper colourings on quotients,
+transversals of signed vector classes, deletion of vertices of degree at most two,
+partition inversion and injectivity obstructions. The graph enumeration and the
+translation of remaining graphs into branch equations are still separate steps.
