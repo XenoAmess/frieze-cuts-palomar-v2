@@ -41,3 +41,10 @@ The [sieve project](sieve/RESULTS.md) passes from cyclic cuts to unordered label
 diagonals and proves the two weighted counting identities at every odd prime.
 The graph counts are represented by closed walk classes grouped by initial edge.
 This does not evaluate all the resulting graph counts or prove the limit laws.
+
+## Counts from matrix words
+
+The [numerical proofs](numbers/RESULTS.md) enumerate middle segments, prove unique
+completion and count compatible profiles with multiplicities. They check the six
+small-prime rows at 3 and 5 directly from the definitions and prove the two
+examples modulo ten. They make no use of the residual graph table.
